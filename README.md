@@ -9,17 +9,18 @@ Updates started on May 1, 2025 so the history starts from there. This repository
 
 ### Release
 
-[26.4](https://github.com/Kale-Ko/mc-assets/tree/26_4)
+[26.4.1](https://github.com/Kale-Ko/mc-assets/tree/26_4_1)
 
 ### Snapshot
 
-[26.4.1-rc-4](https://github.com/Kale-Ko/mc-assets/tree/26_4_1-rc-4)
+[26.4.1](https://github.com/Kale-Ko/mc-assets/tree/26_4_1)
 
 ## Version List
 
 <details>
-  <summary><b id="latest">Latest</b></summary>
+  <summary><b id="26_4_1">26.4.1</b></summary>
 
+  [26.4.1](https://github.com/Kale-Ko/mc-assets/tree/26_4_1)\
   [26.4.1-rc-4](https://github.com/Kale-Ko/mc-assets/tree/26_4_1-rc-4)\
   [26.4.1-rc-3](https://github.com/Kale-Ko/mc-assets/tree/26_4_1-rc-3)\
   [26.4.1-rc-2](https://github.com/Kale-Ko/mc-assets/tree/26_4_1-rc-2)\
